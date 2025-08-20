@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:ital,wght@0,100..900;1,100..900&family=MuseoModerno:ital,wght@0,100..900;1,100..900&family=Quicksand&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sriracha&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" type="img/png" href="./img/cerrar.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Login screen</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="passcontainer">
+            <div class="passheader">
+                <h1 class="pass-title">Enter your password</h1>
+
+                <div class="avatar-field">
+                    <img src="./img/59. User.png" alt="" class="user-avatar">
+                    <div class="userinfo">
+                        <h2 class="account-type">Bussines Account</h2>
+                        <p class="bigName"></p>
+                    </div>
+                </div>
+
+                <div class="formfield">
+                    <form action="#" id="passForm">
+                        <div class="pass-info">
+                            <p class="pass-name">Username:</p>
+                            <input type="text" id="username" placeholder="Type your name" minlength="5" maxlength="32" required>
+                            <p class="pass-name">Password</p>
+                            <input type="password" id="password" placeholder="Type your password" autocomplete="current-password"  required>    
+                            <img src="./img/candado01.png" alt="user-avatar" class="pass-icon">
+                            <p id="welcome_msg"><b></b></p>
+                        </div>
+                        
+                        <div class="validation">
+                            <button class="signin-btn">Continue</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+            <div class="modal-container" id="modalContainer">
+                <div class="modal-content" id="modalContent">
+                    <span class="modal-close" id="modal_close">&times;</span>
+                    <h1 id="modal-h1">Hey <span id="spanUser" class="span-user"></span> it is you again!</h1>
+                    <img src="./img/59. User.png" alt="user-avatar" class="user-avatar">
+                    <p>Welcome back</p>
+                    <button class="close-btn" id="closeBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
